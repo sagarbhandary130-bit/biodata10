@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Projects | Sagar Bhandary</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header and Navigation -->
+    <header>
+
+        <a class="brand" href="index.html">
+            Sagar Bhandary<span>.</span>
+        </a>
+
+        <button class="menu" aria-expanded="false" aria-controls="nav">
+            Menu
+        </button>
+
+        <nav id="nav">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+            <a href="projects.html" aria-current="page">Projects</a>
+        </nav>
+
+        <button id="theme" aria-label="Toggle colour theme">
+            ◐
+        </button>
+
+    </header>
+
+    <!-- Main Content -->
+    <main id="main">
+
+        <!-- Page Heading -->
+        <section class="heading">
+
+            <p class="eyebrow">
+                04 / SELECTED PROJECTS
+            </p>
+
+            <h1>
+                Built with <em>purpose.</em>
+            </h1>
+
+            <p class="lead">
+                A collection of academic applications and experiments.
+            </p>
+
+        </section>
+
+        <!-- Project Filters -->
+        <div class="filters" aria-label="Filter projects">
+
+            <button data-filter="all" aria-pressed="true">
+                All work
+            </button>
+
+            <button data-filter="ai" aria-pressed="false">
+                Artificial intelligence
+            </button>
+
+            <button data-filter="web" aria-pressed="false">
+                Web development
+            </button>
+
+        </div>
+
+        <!-- Project Counter -->
+        <p id="count" aria-live="polite">
+            2 projects
+        </p>
+
+        <!-- Project Cards -->
+        <div class="cards project-grid">
+
+            <!-- Project 1: TalentMatch AI -->
+            <article id="talentmatch" data-category="ai web">
+
+                <div class="art art-one">
+                    <span>TM.</span>
+                    <small>RECRUITMENT / 01</small>
+                </div>
+
+                <span class="tag">
+                    FLASK · AI · DATABASE
+                </span>
+
+                <h2>TalentMatch AI</h2>
+
+                <p>
+                    Connects employee profiles and company requirements
+                    through weighted matching and optional AI analysis.
+                </p>
+
+                <details>
+
+                    <summary>Project features</summary>
+
+                    <p>
+                        Role-based accounts, resume uploads,
+                        profile discovery and accepted-request messaging.
+                    </p>
+
+                </details>
+
+                <a href="https://talentmatch-ai-5vww.onrender.com/"
+                   target="_blank"
+                   rel="noopener">
+
+                    Visit deployed project ↗
+
+                </a>
+
+            </article>
+
+            <!-- Project 2: EcoVisionAI -->
+            <article id="ecovision" data-category="ai web">
+
+                <div class="art art-two">
+                    <span>EV.</span>
+                    <small>SUSTAINABILITY / 02</small>
+                </div>
+
+                <span class="tag">
+                    PYTHON · IMAGE CLASSIFICATION
+                </span>
+
+                <h2>EcoVisionAI</h2>
+
+                <p>
+                    Explores automated waste identification
+                    through uploaded images.
+                </p>
+
+                <details>
+
+                    <summary>Project features</summary>
+
+                    <p>
+                        Waste categories include plastic, paper,
+                        metal, glass, organic and general waste.
+                    </p>
+
+                </details>
+
+            </article>
+
+        </div>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+
+        <span>
+            © <span id="year"></span> Sagar Bhandary · Student portfolio
+        </span>
+
+        <a href="#main">
+            Back to top ↑
+        </a>
+
+    </footer>
+
+</body>
+
+</html>
